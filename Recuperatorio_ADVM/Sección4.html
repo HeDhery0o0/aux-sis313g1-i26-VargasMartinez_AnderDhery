@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UATF - Iniciar Sesión</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="bodyNivel2">
+
+    <div class="BarraSupnivel2">
+        <h1>UNIVERSIDAD AUTÓNOMA TOMAS FRÍAS</h1>
+    </div>
+
+    <div class="bloquecentro">
+
+        <div class="banner-verde">
+            Aquí podrá actualizar su información para su Carnet de Universitario,
+            Material de Apoyo, Programación de materias y mucho más.
+        </div>
+
+        <form class="formulario-login">
+
+            <div class="fila-campo">
+                <label for="usuario">R.U. o Usuario</label>
+                <input type="text" id="usuario" name="usuario">
+            </div>
+
+            <div class="fila-campo">
+                <label for="clave">Contraseña o Clave</label>
+                <input type="password" id="clave" name="clave">
+            </div>
+
+            <div class="fila-boton">
+                <button type="button" class="btn-iniciar" onclick="ingresar()">
+                    Iniciar Sesión
+                </button>
+            </div>
+
+        </form>
+
+        <div class="seccion-tramites">
+
+            <p class="titulo-tramites">
+                TRÁMITES: Aquí puede realizar los trámites de:
+            </p>
+
+            <ul>
+                <li><a href="#">Anulación de Carrera</a></li>
+                <li><a href="#">Traspasos de Carrera</a></li>
+                <li><a href="#">Cambios de Carrera</a></li>
+                <li><a href="#">Transferencias de carrera</a></li>
+            </ul>
+
+        </div>
+
+    </div>
+
+    <div class="contenedor-volver">
+        <a href="index.html" class="VOLVER">Volver al Inicio</a>
+    </div>
+
+    <script>
+        function ingresar() {
+            var ru = document.getElementById("usuario").value;
+            var clave = document.getElementById("clave").value;
+
+            if (ru === "00000" && clave === "11111") {
+                window.location.href = "Sección3.html";
+            } else {
+                alert("R.U. o contraseña incorrectos");
+            }
+        }
+    </script>
+
+</body>
+</html>
